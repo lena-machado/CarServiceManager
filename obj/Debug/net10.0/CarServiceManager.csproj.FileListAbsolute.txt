@@ -1,0 +1,14 @@
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\bin\Debug\net10.0\CarServiceManager.exe
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\bin\Debug\net10.0\CarServiceManager.deps.json
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\bin\Debug\net10.0\CarServiceManager.runtimeconfig.json
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\bin\Debug\net10.0\CarServiceManager.dll
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\bin\Debug\net10.0\CarServiceManager.pdb
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.AssemblyInfoInputs.cache
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.AssemblyInfo.cs
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.csproj.CoreCompileInputs.cache
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.dll
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\refint\CarServiceManager.dll
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.pdb
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\CarServiceManager.genruntimeconfig.cache
+C:\Users\TESTER\source\repos\CarServiceManager\CarServiceManager\obj\Debug\net10.0\ref\CarServiceManager.dll
